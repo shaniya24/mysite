@@ -1,0 +1,61 @@
+
+/* General page styling */
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #FFF9FA;
+    color: #40343A;
+}
+
+/* Website header */
+header {
+    background-color: #FCE8EF;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    margin: 0;
+    color: #40343A;
+}
+
+/* Navigation menu */
+nav {
+    background-color: #F5B8CC;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: #40343A;
+    text-decoration: none;
+    margin: 15px;
+    font-weight: bold;
+}
+
+/* Main content area */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+}
+
+section {
+    text-align: center;
+    padding: 20px;
+}
+
+h2 {
+    color: #D982A2;
+}
+
+/* Website footer */
+footer {
+    background-color: #FCE8EF;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
