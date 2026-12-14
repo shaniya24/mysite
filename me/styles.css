@@ -59,3 +59,110 @@ footer {
     padding: 20px;
     margin-top: 30px;
 }
+
+/* Homepage Layout */
+.home-intro {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 30px;
+}
+
+/* Homepage Picture */
+.home-image img {
+    width: 320px;
+    height: 400px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.12);
+}
+
+/* Introduction Text */
+.home-text {
+    max-width: 500px;
+}
+
+.photo-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 35px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.photo-gallery figure {
+    width: 350px;
+    background-color: white;
+    padding: 15px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.photo-gallery img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.photo-gallery figcaption {
+    padding: 12px;
+    color: #725C64;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .photo-gallery figure {
+        width: 100%;
+    }
+}
+
+
+.resume-page {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 25px;
+}
+
+.resume-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.resume-heading h2 {
+    color: #A66C83;
+    font-size: 32px;
+}
+
+.resume-section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+    border-left: 5px solid #C18A91;
+}
+
+.resume-section h3 {
+    color: #A66C83;
+    margin-top: 0;
+}
+
+.resume-section h4 {
+    color: #725C64;
+    margin-bottom: 5px;
+}
+
+.resume-section p,
+.resume-section li {
+    line-height: 1.7;
+}
+
+.resume-section ul {
+    padding-left: 25px;
+}
